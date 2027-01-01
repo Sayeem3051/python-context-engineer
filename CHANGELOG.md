@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [0.1.14] — 2027-01-01
+
+### Fixed
+
+- Prevented Git option injection through the `git_base` setting.
+
 ## [0.1.13] — 2027-01-01
 
 ### Fixed

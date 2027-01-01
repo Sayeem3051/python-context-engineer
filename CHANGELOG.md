@@ -2,6 +2,15 @@
 
 ## [Unreleased]
 
+## [0.1.13] — 2027-01-01
+
+### Fixed
+
+- Preserved every retrieved RAG chunk when import-graph expansion is enabled, including multiple matching chunks from the same file.
+- Applied Python skeleton generation to files added through import-graph expansion.
+- Improved tight-budget truncation by trimming oversized leading lines and accounting for serialized wrapper overhead before returning the context bundle.
+- Kept a useful single-file fallback for small but valid token budgets.
+
 ## [0.1.12] — 2026-12-16
 
 ### Fixed
